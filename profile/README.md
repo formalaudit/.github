@@ -4,6 +4,6 @@
 
 `pip install speccone && speccone demo` · [PyPI](https://pypi.org/project/speccone/) · [Try the live demo](https://huggingface.co/spaces/QianPeng01/speccone)
 
-[PaperSpecDrift-Bench](https://github.com/formalaudit/paperspecdrift-bench) includes 40 pairs of claims that share identical Lean code. Only one claim in each pair spells out the restriction.
+[PaperSpecDrift-Bench](https://github.com/formalaudit/paperspecdrift-bench) pairs historical audits, ten external Mathlib repositories, controlled disclosure twins, and 320 offline RLVR proof attempts.
 
-[Proof Repair or a Narrower Claim? Auditing Lean 4 Revisions](https://doi.org/10.5281/zenodo.25654682) · Qian Peng and Peiwei Wu
+[Proof Repair or a Narrower Claim? Auditing Lean 4 Revisions](https://doi.org/10.5281/zenodo.25654681) · Qian Peng and Peiwei Wu
